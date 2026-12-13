@@ -1,0 +1,1096 @@
+/* Header */
+.kontak-head { margin-bottom: var(--sp-4); }
+.kontak-head__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+.kontak-head__intro { flex: 1 1 460px; max-width: 640px; border-left: 4px solid var(--c-brand-dark); padding-left: var(--sp-2); }
+.kontak-head__title { margin: 0 0 4px; color: var(--c-text); }
+.kontak-head__desc { font-size: var(--fs-xs); line-height: 1.65; color: var(--c-muted); }
+
+.kontak-head__badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: #fff;
+  border: 1px solid var(--neutral-200);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--c-text);
+}
+.status-badge__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+}
+
+/* 4 Kartu Saluran Komunikasi Utama */
+.kontak-channels {
+  display: grid;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-4);
+}
+.channel-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-3);
+  border-radius: var(--radius-md);
+  background: #fff;
+  border: 1px solid var(--neutral-200);
+  box-shadow: 0 1px 5px rgba(43, 40, 37, 0.06);
+}
+.channel-card--featured {
+  background: linear-gradient(155deg, var(--c-brand-dark), #143623);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: var(--shadow-card);
+}
+.channel-card--warning {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+.channel-card--info {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+.channel-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.channel-card__icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+}
+.channel-card--featured .channel-card__icon {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+.channel-card--warning .channel-card__icon {
+  background: #fef3c7;
+  color: #b45309;
+}
+.channel-card--info .channel-card__icon {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.channel-card__status {
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+  font-size: 11px;
+  font-weight: 700;
+}
+.channel-card--featured .channel-card__status {
+  background: rgba(255, 255, 255, 0.18);
+  color: #bbf7d0;
+}
+.channel-card--warning .channel-card__status {
+  background: #fef3c7;
+  color: #92400e;
+}
+.channel-card--info .channel-card__status {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.channel-card__title { font-size: var(--fs-base); }
+.channel-card__desc {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--c-muted);
+}
+.channel-card--featured .channel-card__desc { color: rgba(255, 255, 255, 0.85); }
+
+.channel-card__highlight {
+  margin-top: auto;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--neutral-100);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--c-text);
+}
+.channel-card--featured .channel-card__highlight {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+.channel-card--warning .channel-card__highlight {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.channel-card__cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-top: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--c-brand-dark);
+}
+.channel-card__cta:hover { text-decoration: underline; }
+.channel-card__cta.is-featured {
+  margin-top: 4px;
+  padding: 8px 12px;
+  border-radius: var(--radius-pill);
+  background: #4ade80;
+  color: #052e16;
+  text-decoration: none;
+}
+.channel-card__cta.is-featured:hover { background: #86efac; }
+
+/* Panel Direktori Pamong & SOP */
+.kontak-panel {
+  margin-bottom: var(--sp-4);
+  padding: var(--sp-3);
+  background: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: 0 1px 6px rgba(43, 40, 37, 0.08);
+}
+.kontak-panel__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-3);
+}
+.kontak-panel__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--c-brand);
+  margin-bottom: 3px;
+}
+.kontak-panel__sub {
+  max-width: 380px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--c-muted);
+}
+
+/* Direktori Pamong */
+.pamong-grid {
+  display: grid;
+  gap: var(--sp-2);
+}
+.pamong-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-md);
+  background: var(--neutral-100);
+}
+.pamong-card__top {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.pamong-avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--c-brand-dark);
+}
+.pamong-avatar--emerald { background: #15803d; }
+.pamong-avatar--amber { background: #b45309; }
+.pamong-avatar--slate { background: #334155; }
+
+.pamong-card__top h3 { font-size: 14px; color: var(--c-text); }
+.pamong-card__top p { font-size: 12px; color: var(--c-muted); }
+.pamong-card__tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+  font-size: 10px;
+  font-weight: 700;
+}
+.pamong-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--neutral-200);
+}
+.pamong-card__phone { font-size: 12px; font-weight: 700; color: var(--c-text); }
+.pamong-card__actions { display: flex; gap: 5px; }
+.pamong-icon-btn {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--c-brand-dark);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.pamong-icon-btn:hover { background: var(--c-brand); color: #fff; }
+
+/* SOP 4 Langkah */
+.sop-grid {
+  display: grid;
+  gap: var(--sp-2);
+}
+.sop-card {
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-md);
+  background: var(--neutral-100);
+}
+.sop-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--sp-1);
+}
+.sop-card__num {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--c-brand-dark);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+.sop-card__icon { color: var(--c-muted); }
+.sop-card h3 { font-size: 14px; margin-bottom: 4px; }
+.sop-card p { font-size: 12px; line-height: 1.55; color: var(--c-muted); }
+
+/* Workspace 2 Kolom: Form Pengaduan + Sidebar */
+.kontak-workspace {
+  display: grid;
+  gap: var(--sp-3);
+  align-items: start;
+  margin-bottom: var(--sp-4);
+}
+.pengaduan-card {
+  padding: var(--sp-3);
+  background: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: 0 1px 6px rgba(43, 40, 37, 0.08);
+}
+
+/* Priority Radio Cards */
+.priority-grid {
+  display: grid;
+  gap: 8px;
+}
+.priority-card {
+  padding: 10px 12px;
+  border: 1.5px solid var(--neutral-200);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.priority-card strong {
+  display: block;
+  font-size: 13px;
+  color: var(--c-text);
+}
+.priority-card span {
+  font-size: 11px;
+  color: var(--c-muted);
+}
+.priority-card.is-active {
+  border-color: var(--c-brand-dark);
+  background: var(--secondary-100);
+}
+.priority-card.is-active strong { color: var(--c-brand-dark); }
+
+.pengaduan-submit-btn {
+  width: 100%;
+  justify-content: center;
+  margin-top: var(--sp-3);
+  padding: 12px var(--sp-3);
+}
+
+/* Sukses Pengaduan & Tiket */
+.pengaduan-success {
+  text-align: center;
+  padding: var(--sp-5) var(--sp-3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.pengaduan-success__icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+}
+.tiket-box {
+  width: min(100%, 420px);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-md);
+  background: var(--neutral-100);
+  border: 1px dashed var(--c-brand);
+}
+.tiket-box > span {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--c-muted);
+}
+.tiket-box__row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  margin: 6px 0;
+}
+.tiket-box__row strong { font-size: 18px; color: var(--c-brand-dark); }
+.tiket-box small { font-size: 11px; color: var(--c-muted); }
+
+/* Sidebar Kanan */
+.kontak-sidebar {
+  display: grid;
+  gap: var(--sp-3);
+}
+.sidebar-box {
+  padding: var(--sp-3);
+  background: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: 0 1px 6px rgba(43, 40, 37, 0.08);
+}
+.sidebar-box--mint { background: var(--secondary-100); }
+.sidebar-box__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.sidebar-box__head h3,
+.sidebar-box__title-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  color: var(--c-text);
+}
+.sidebar-box__title-inline { margin-bottom: 6px; }
+.sidebar-box__desc {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin-bottom: var(--sp-2);
+}
+
+.sidebar-map {
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  height: 170px;
+  background: var(--neutral-200);
+  margin-bottom: var(--sp-2);
+}
+.sidebar-map iframe { width: 100%; height: 100%; border: 0; display: block; }
+.sidebar-map-actions {
+  display: flex;
+  gap: 6px;
+}
+.sidebar-map-actions__main { flex: 1; justify-content: center; }
+
+.sosmed-list { display: grid; gap: 8px; }
+.sosmed-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--neutral-100);
+  transition: background 0.2s;
+}
+.sosmed-tile:hover { background: var(--secondary-100); }
+.sosmed-tile__icon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background: var(--c-brand-dark);
+  color: #fff;
+}
+.sosmed-tile__meta { flex: 1; min-width: 0; }
+.sosmed-tile__meta strong { display: block; font-size: 12px; color: var(--c-text); }
+.sosmed-tile__meta span { font-size: 11px; color: var(--c-muted); }
+.sosmed-tile__arrow { color: var(--c-muted); }
+
+.direct-call-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: #fff;
+}
+.direct-call-box span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--c-text);
+}
+
+/* Banner Maklumat Pelayanan Publik */
+.maklumat-banner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+  border-radius: var(--radius-md);
+  background: var(--secondary-100);
+  border: 1px solid #bbf7d0;
+}
+.maklumat-banner__shield {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: var(--c-brand-dark);
+  color: #fff;
+}
+.maklumat-banner__body h2 { margin: 6px 0; color: var(--c-text); }
+.maklumat-banner__body blockquote {
+  margin: 0;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--c-text);
+}
+.maklumat-banner__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin-top: var(--sp-2);
+  padding-top: var(--sp-2);
+  border-top: 1px solid rgba(31, 77, 51, 0.14);
+}
+.maklumat-banner__foot small { font-size: 11px; color: var(--c-muted); }
+.maklumat-banner__sign {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: right;
+  color: var(--c-brand-dark);
+}
+.maklumat-banner__sign strong { display: block; font-size: 13px; color: var(--c-text); }
+.maklumat-banner__sign span { font-size: 11px; color: var(--c-muted); }
+
+/* Responsive Breakpoints */
+@media (min-width: 640px) {
+  .kontak-channels { grid-template-columns: repeat(2, 1fr); }
+  .pamong-grid { grid-template-columns: repeat(2, 1fr); }
+  .sop-grid { grid-template-columns: repeat(2, 1fr); }
+  .priority-grid { grid-template-columns: repeat(3, 1fr); }
+  .pengaduan-card { padding: var(--sp-4); }
+  .maklumat-banner { flex-direction: row; align-items: flex-start; padding: var(--sp-4); }
+}
+
+@media (min-width: 960px) {
+  .kontak-channels { grid-template-columns: repeat(4, 1fr); }
+  .pamong-grid { grid-template-columns: repeat(4, 1fr); }
+  .sop-grid { grid-template-columns: repeat(4, 1fr); }
+  .kontak-workspace { grid-template-columns: 1.45fr 1fr; }
+}
+
+
+/* =========================================================
+   Kontak Page v2 Layout (Sesuai Referensi Desain Baru)
+   ========================================================= */
+.kontak-v2 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+/* 1. Hero Banner */
+.kontak-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 28px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #1b4332 0%, #245940 55%, #163a2a 100%);
+  color: #fff;
+  box-shadow: var(--shadow-card);
+}
+.kontak-hero__watermark {
+  position: absolute;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-50%) rotate(90deg);
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: rgba(255, 255, 255, 0.035);
+  pointer-events: none;
+  user-select: none;
+}
+.kontak-hero__top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-3);
+}
+.kontak-hero__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #e8f5ee;
+}
+.kontak-hero__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #52d18c;
+}
+.kontak-hero__crumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(0, 0, 0, 0.18);
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.85);
+}
+.kontak-hero__crumb a:hover {
+  text-decoration: underline;
+}
+.kontak-hero__body {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+}
+.kontak-hero__title {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 10px;
+  font-size: clamp(30px, 4.5vw, 46px);
+  line-height: 1.12;
+  font-weight: 800;
+  color: #fff;
+}
+.kontak-hero__accent {
+  font-style: italic;
+  font-weight: 500;
+  color: #9ce0b8;
+}
+.kontak-hero__desc {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.88);
+}
+.kontak-hero__foot {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin-top: var(--sp-3);
+  padding-top: var(--sp-3);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+.kontak-hero__features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.9);
+}
+.kontak-hero__features span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* 2. 3 Kartu Ringkasan Atas */
+.kontak-top-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-3);
+}
+.kontak-top-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid var(--neutral-200);
+  box-shadow: var(--shadow-card);
+}
+.kontak-top-card__icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+}
+.kontak-top-card__eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--c-muted);
+  text-transform: uppercase;
+}
+.kontak-top-card__title {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: var(--c-text);
+}
+.kontak-top-card__val {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--c-brand);
+  word-break: break-word;
+}
+.kontak-top-card__desc {
+  margin: 2px 0 0;
+  font-size: var(--fs-xs);
+  line-height: 1.55;
+  color: var(--c-muted);
+}
+
+/* 3. Section Sapa Pengurus Desa */
+.kontak-sapa {
+  padding: 28px;
+  border-radius: 22px;
+  background: #f1f4f2;
+  border: 1px solid #e3e9e5;
+}
+.kontak-sapa__head {
+  max-width: 720px;
+  margin-bottom: var(--sp-4);
+}
+.kontak-sapa__eyebrow {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--c-brand);
+}
+.kontak-sapa__title {
+  margin: 0 0 8px;
+  color: var(--c-text);
+}
+.kontak-sapa__desc {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.65;
+  color: var(--c-muted);
+}
+.kontak-sapa__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-3);
+}
+.sapa-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid var(--neutral-200);
+  box-shadow: var(--shadow-card);
+}
+.sapa-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.sapa-card__icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+}
+.sapa-card__badge {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--neutral-100);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--c-muted);
+}
+.sapa-card__eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--c-muted);
+  text-transform: uppercase;
+}
+.sapa-card__big {
+  margin: 0;
+  font-size: var(--fs-lg);
+  font-weight: 800;
+  color: var(--c-text);
+  line-height: 1.25;
+}
+.sapa-card__big--email {
+  font-size: var(--fs-md);
+  word-break: break-word;
+}
+.sapa-card__desc {
+  margin: 0;
+  font-size: var(--fs-xs);
+  line-height: 1.55;
+  color: var(--c-muted);
+}
+.sapa-card__subbox {
+  margin-top: auto;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--neutral-100);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sapa-card__subbox span {
+  font-size: 10px;
+  color: var(--c-muted);
+}
+.sapa-card__subbox strong {
+  font-size: 12px;
+  color: var(--c-text);
+  word-break: break-word;
+}
+.sapa-card__btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+  font-size: 12px;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+.sapa-card__btn:hover {
+  background: var(--secondary-200);
+}
+.sapa-social-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+.sapa-social-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px 6px;
+  border-radius: 10px;
+  background: var(--neutral-100);
+  color: var(--c-text);
+  font-size: 11px;
+  font-weight: 700;
+  transition: background 0.2s, color 0.2s;
+}
+.sapa-social-tile:hover {
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+}
+.sapa-card__handle {
+  margin: 4px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--neutral-200);
+  font-size: 11px;
+  color: var(--c-muted);
+}
+.sapa-card__handle strong {
+  color: var(--c-text);
+}
+
+/* 4. Kantor Balai Desa, Jadwal & Peta */
+.kontak-lokasi {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+.kontak-lokasi__top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-3);
+}
+.balai-info-card,
+.jadwal-card {
+  padding: 22px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid var(--neutral-200);
+  box-shadow: var(--shadow-card);
+}
+.balai-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--secondary-100);
+  color: var(--c-brand-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+}
+.balai-status-pill__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2f9e62;
+}
+.balai-info-card__title {
+  margin: 0 0 8px;
+  font-size: var(--fs-md);
+  font-weight: 800;
+  color: var(--c-text);
+}
+.balai-info-card__addr {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 0 0 14px;
+  font-size: var(--fs-xs);
+  line-height: 1.55;
+  color: var(--c-muted);
+}
+.balai-info-card__addr svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--c-brand);
+}
+.balai-info-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.jadwal-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.jadwal-card__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--c-text);
+}
+.jadwal-card__tz {
+  font-size: 11px;
+  color: var(--c-muted);
+}
+.jadwal-card__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+.jadwal-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--neutral-100);
+}
+.jadwal-tile__day {
+  font-size: 11px;
+  color: var(--c-muted);
+}
+.jadwal-tile__time {
+  font-size: var(--fs-sm);
+  font-weight: 800;
+  color: var(--c-text);
+}
+.jadwal-tile__note {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--c-brand);
+}
+.kontak-map-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--neutral-200);
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+.kontak-map-card iframe {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border: 0;
+}
+.kontak-map-card__legend {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  gap: 14px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.94);
+  font-size: 11px;
+  color: var(--c-muted);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+.kontak-map-card__legend strong {
+  color: var(--c-text);
+}
+
+/* 5. Banner Darurat Bawah */
+.kontak-darurat {
+  padding: 36px 24px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #1b4332 0%, #153527 100%);
+  color: #fff;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+.kontak-darurat__eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #9ce0b8;
+}
+.kontak-darurat__title {
+  margin: 0 0 8px;
+  color: #fff;
+}
+.kontak-darurat__desc {
+  max-width: 580px;
+  margin: 0 auto 20px;
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+.kontak-darurat__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.kontak-darurat__btn-call {
+  background: #2f9e62;
+  color: #fff;
+}
+.kontak-darurat__btn-call:hover {
+  background: #268451;
+}
+.kontak-darurat__btn-wa {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+.kontak-darurat__btn-wa:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+@media (min-width: 768px) {
+  .kontak-hero {
+    padding: 36px 40px;
+  }
+  .kontak-top-grid,
+  .kontak-sapa__grid,
+  .jadwal-card__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .kontak-lokasi__top {
+    grid-template-columns: 1fr 1.25fr;
+  }
+}
